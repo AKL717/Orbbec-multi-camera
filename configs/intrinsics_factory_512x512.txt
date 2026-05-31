@@ -1,0 +1,170 @@
+# Orbbec Femto Bolt factory intrinsics dump
+# Profile requested: color=1920x1080 depth=512x512
+# (SDK returns the profile-dependent intrinsics — if you use a different
+#  resolution at runtime, fx/fy/cx/cy scale accordingly.)
+
+====================================================
+# Camera: TOP  sn=CL87B53003T
+====================================================
+
+[COLOR]
+color_width:  1920
+color_height: 1080
+color_fx: 1122.989624
+color_fy: 1122.081543
+color_cx: 949.604187
+color_cy: 531.751343
+color_K_matrix:
+  [ 1122.989624, 0, 949.604187 ]
+  [ 0, 1122.081543, 531.751343 ]
+  [ 0, 0, 1 ]
+color_dist_k1: 0.08451871
+color_dist_k2: -0.11172614
+color_dist_k3: 0.04606518
+color_dist_k4: 0.00000000
+color_dist_k5: 0.00000000
+color_dist_k6: 0.00000000
+color_dist_p1: -0.00012093
+color_dist_p2: -0.00041064
+color_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  0.08451871 -0.11172614 -0.00012093 -0.00041064 0.04606518 0.00000000 0.00000000 0.00000000
+
+[DEPTH]
+depth_width:  512
+depth_height: 512
+depth_fx: 252.740906
+depth_fy: 252.720154
+depth_cx: 261.789978
+depth_cy: 260.677979
+depth_K_matrix:
+  [ 252.740906, 0, 261.789978 ]
+  [ 0, 252.720154, 260.677979 ]
+  [ 0, 0, 1 ]
+depth_dist_k1: 21.54479408
+depth_dist_k2: 11.58167076
+depth_dist_k3: 0.45516354
+depth_dist_k4: 21.83962822
+depth_dist_k5: 18.88519859
+depth_dist_k6: 2.76446676
+depth_dist_p1: 0.00002813
+depth_dist_p2: 0.00002662
+depth_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  21.54479408 11.58167076 0.00002813 0.00002662 0.45516354 21.83962822 18.88519859 2.76446676
+
+[D2C_EXTRINSIC] (depth -> color, translation in mm)
+d2c_R (depth -> color, 3x3 row-major):
+      0.99444586     0.01162820     0.00246504 
+     -0.01182303     0.99438012     0.10520647 
+     -0.00122783    -0.10522819     0.99444735 
+d2c_t (mm): [ -32.9103, -0.9404, 2.2832 ]
+
+====================================================
+# Camera: LEFT  sn=CL87B53001A
+====================================================
+
+[COLOR]
+color_width:  1920
+color_height: 1080
+color_fx: 1125.211548
+color_fy: 1124.602783
+color_cx: 961.109802
+color_cy: 520.160889
+color_K_matrix:
+  [ 1125.211548, 0, 961.109802 ]
+  [ 0, 1124.602783, 520.160889 ]
+  [ 0, 0, 1 ]
+color_dist_k1: 0.08489463
+color_dist_k2: -0.11315403
+color_dist_k3: 0.04722695
+color_dist_k4: 0.00000000
+color_dist_k5: 0.00000000
+color_dist_k6: 0.00000000
+color_dist_p1: -0.00007355
+color_dist_p2: -0.00011186
+color_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  0.08489463 -0.11315403 -0.00007355 -0.00011186 0.04722695 0.00000000 0.00000000 0.00000000
+
+[DEPTH]
+depth_width:  512
+depth_height: 512
+depth_fx: 252.058121
+depth_fy: 252.043747
+depth_cx: 258.928802
+depth_cy: 258.104950
+depth_K_matrix:
+  [ 252.058121, 0, 258.928802 ]
+  [ 0, 252.043747, 258.104950 ]
+  [ 0, 0, 1 ]
+depth_dist_k1: 6.66275072
+depth_dist_k2: 4.68205166
+depth_dist_k3: 0.24273114
+depth_dist_k4: 6.97790337
+depth_dist_k5: 6.93359900
+depth_dist_k6: 1.28307819
+depth_dist_p1: 0.00002987
+depth_dist_p2: 0.00004754
+depth_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  6.66275072 4.68205166 0.00002987 0.00004754 0.24273114 6.97790337 6.93359900 1.28307819
+
+[D2C_EXTRINSIC] (depth -> color, translation in mm)
+d2c_R (depth -> color, 3x3 row-major):
+      0.99389833     0.01311879    -0.00108767 
+     -0.01291872     0.99381125     0.11032803 
+      0.00252831    -0.11030442     0.99389464 
+d2c_t (mm): [ -32.3522, -0.9941, 2.3165 ]
+
+====================================================
+# Camera: RIGHT  sn=CL87B53003Z
+====================================================
+
+[COLOR]
+color_width:  1920
+color_height: 1080
+color_fx: 1129.649536
+color_fy: 1129.112305
+color_cx: 947.209534
+color_cy: 534.440186
+color_K_matrix:
+  [ 1129.649536, 0, 947.209534 ]
+  [ 0, 1129.112305, 534.440186 ]
+  [ 0, 0, 1 ]
+color_dist_k1: 0.08281533
+color_dist_k2: -0.11072858
+color_dist_k3: 0.04691103
+color_dist_k4: 0.00000000
+color_dist_k5: 0.00000000
+color_dist_k6: 0.00000000
+color_dist_p1: -0.00027949
+color_dist_p2: -0.00041271
+color_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  0.08281533 -0.11072858 -0.00027949 -0.00041271 0.04691103 0.00000000 0.00000000 0.00000000
+
+[DEPTH]
+depth_width:  512
+depth_height: 512
+depth_fx: 252.069397
+depth_fy: 252.086411
+depth_cx: 258.626862
+depth_cy: 260.864716
+depth_K_matrix:
+  [ 252.069397, 0, 258.626862 ]
+  [ 0, 252.086411, 260.864716 ]
+  [ 0, 0, 1 ]
+depth_dist_k1: 11.83534050
+depth_dist_k2: 7.40953541
+depth_dist_k3: 0.34975412
+depth_dist_k4: 12.13854027
+depth_dist_k5: 11.42317295
+depth_dist_k6: 1.92717922
+depth_dist_p1: 0.00005135
+depth_dist_p2: 0.00003461
+depth_dist_opencv_order(k1 k2 p1 p2 k3 k4 k5 k6):
+  11.83534050 7.40953541 0.00005135 0.00003461 0.34975412 12.13854027 11.42317295 1.92717922
+
+[D2C_EXTRINSIC] (depth -> color, translation in mm)
+d2c_R (depth -> color, 3x3 row-major):
+      0.99464941     0.00109268     0.00507259 
+     -0.00161025     0.99466157     0.10317815 
+     -0.00493277    -0.10318492     0.99464995 
+d2c_t (mm): [ -32.4842, -1.3499, 1.8256 ]
+

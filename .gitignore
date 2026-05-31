@@ -1,0 +1,45 @@
+# Build outputs
+build/
+build_*/
+out/
+bin/
+Release/
+Debug/
+x64/
+.vs/
+.vscode/
+
+# Binaries and runtime libraries
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.vcxproj*
+*.sln
+
+# Captured data and generated point clouds
+data/
+Log/
+*.pcd
+*.ply
+*.obj
+*.png
+*.jpg
+*.jpeg
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local/editor files
+*.log
+*.tmp
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
